@@ -50,7 +50,7 @@ group :development, :test do
   gem "factory_bot_rails"
   gem "faker", git: "https://github.com/faker-ruby/faker.git", branch: "main"
   gem "pry-rails"
-  gem "rspec-rails", "~> 6.0.0"
+  gem "rspec-rails", "~> 8.0.2"
 
 
   # Static analysis for security vulnerabilities [https://brakemanscanner.org/]
